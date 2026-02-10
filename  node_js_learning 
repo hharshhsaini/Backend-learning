@@ -1,0 +1,26 @@
+1. to install any package - we use (npm i [package name])
+
+2. To run any JS file in node we use - (node [JS file name])
+
+3. packages.json - it defines that what dependencies are used to run any package.
+
+4. sabhi PACKAGES ek dusre prr depend krr rhe hote hai , prr kuch kuch khuud apne aap me sufficient hote hai .
+
+5. package-lock.json - ye pura btata hai tumhara package konse konse dusre packages prr dependent hai , usme bhi kon konse packages prr dependent hai , mtlb sab kuch batata hai.
+
+6. npm init -y  -> ye run krne se nodejs application initiate hojata hai ki , haan node start hogaya hai, orr ek (package.json) krke file create hojayeegi.
+
+7. server create krne ka best tarika hota hai - (express) package ko install krna.
+ - Express install -> npm i express
+
+8. app.listen(3000) - yaha 3000 PORT number hai , internet ko agar apne system se connet krna hota hai to port use krte hai , ye particulary location bhi boll skte hai , jo apan kisi application ko asign krte hai communicate krne yaa connect krne k liye.
+
+9. req -> request , jo bhi data frontend , ya user ki trf se aa rha hai , usko request bolte hai.
+
+10. res -> response , jo bhi output apan ko backend se frontend me bhejte hai.
+
+11. API - An API (Application Programming Interface) is a set of rules and protocols that enables one software application to communicate with another to exchange data and functionality with each other.
+
+12. frontend ka server alag application ki trh treat kiya jata hai , orr Backend ka server alag application treat kiya jata hai , orr dono hi alag alag ports prr chalte hai.
+
+ 
