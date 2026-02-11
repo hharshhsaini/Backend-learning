@@ -23,4 +23,21 @@
 
 12. frontend ka server alag application ki trh treat kiya jata hai , orr Backend ka server alag application treat kiya jata hai , orr dono hi alag alag ports prr chalte hai.
 
- 
+ Types of API -
+
+ By archietecture and protocol, APIs are -
+ 1. REST APIs
+ 2. SOAP APIs
+ 3. GraphQL APIs
+ 4. gRPC APIs
+ 5. WebSocket APIs
+
+  1. REST APIs: Resource-based, uses standard HTTP methods (GET, POST, etc.), widely adopted for web services due to simplicity and scalability. 
+
+  2. SOAP APIs: XML-based, highly structured, used in regulated industries like finance and healthcare for strict security and transactional integrity.
+  
+  3. GraphQL APIs: Allows clients to request only the data they need, reducing over-fetching and improving performance, ideal for mobile and dynamic apps.
+
+  4. gRPC APIs: High-performance, binary communication using Protocol Buffers over HTTP/2, optimized for internal microservices and real-time systems. 
+
+  5. WebSocket APIs: Enable real-time, bidirectional communication, used for live updates like chat apps and stock tickers.
